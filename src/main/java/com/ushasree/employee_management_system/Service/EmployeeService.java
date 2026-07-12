@@ -28,7 +28,7 @@ else{
 
 return repository.save(employee);
 }
-public Employee gett(int id){
-return repository.gett(id);
-}
+ public List<Employee> getEmployee(){
+        return repository.getEmployee();
+ }
 }

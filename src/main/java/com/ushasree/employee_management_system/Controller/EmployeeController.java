@@ -1,5 +1,7 @@
 package com.ushasree.employee_management_system.Controller;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -25,9 +27,9 @@ System.out.println("reached controler");
         return service.save(employee);
 
     }
-    @GetMapping("")
-    public Employee gett(@PathVariable int id){
-        return service.gett(id);
+    @GetMapping("/employee")
+    public List<Employee> getEmployee(){
+        return service.getEmployee();
 
     }
 }

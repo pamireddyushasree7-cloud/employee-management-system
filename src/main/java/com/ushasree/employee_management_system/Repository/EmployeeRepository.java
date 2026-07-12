@@ -23,9 +23,7 @@ emp.add(employee);
 // Employee emp = new Employee(1, "Usha", 30000, "Development"
 
 // );
-
-public Employee gett(int id){
-    return 
-}
-
+ public List<Employee> getEmployee(){
+        return emp;
+ }
 }
